@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Trained models are reproducible: run `python -m titanic.train`
+models/
+
+# Kaggle test set and generated predictions
+data/test.csv
+submission.csv
+predictions.csv
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+[project]
+name = "titanic-survival-prediction"
+version = "1.0.0"
+description = "Predict which Titanic passengers survived with a leak-free scikit-learn pipeline."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
